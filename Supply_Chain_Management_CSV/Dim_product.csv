@@ -1,0 +1,93 @@
+﻿Product_ID,Product_Name,Category,Sub_Category,Unit_Cost,Unit_Price,Primary_Supplier_ID
+PRD1000,Premium Smartphone Basic,Electronics,Smartphones,734.28,1170.6,SUP009
+PRD1001,Premium Smartphone Pro,Electronics,Smartphones,692.28,1184.48,SUP032
+PRD1002,Budget Smartphone Lite,Electronics,Smartphones,127.46,228.68,SUP008
+PRD1003,Budget Smartphone Max,Electronics,Smartphones,197.22,283.88,SUP011
+PRD1004,Business Laptop Basic,Electronics,Laptops,803.31,1379.25,SUP028
+PRD1005,Business Laptop Plus,Electronics,Laptops,1224.11,2054.12,SUP005
+PRD1006,Business Laptop Basic,Electronics,Laptops,1262.76,1746.8,SUP025
+PRD1007,Business Laptop Basic,Electronics,Laptops,1015.08,1423.29,SUP030
+PRD1008,Gaming Laptop Deluxe,Electronics,Laptops,2063.1,3363.85,SUP001
+PRD1009,Gaming Laptop Deluxe,Electronics,Laptops,1530.9,2110.5,SUP008
+PRD1010,Gaming Laptop Max,Electronics,Laptops,1510.98,2260.93,SUP018
+PRD1011,Wireless Earbuds Pro,Electronics,Accessories,98.37,161.02,SUP022
+PRD1012,Wireless Earbuds Plus,Electronics,Accessories,110.98,173.41,SUP019
+PRD1013,Wireless Earbuds Plus,Electronics,Accessories,49.57,82.83,SUP011
+PRD1014,Wireless Earbuds Deluxe,Electronics,Accessories,100.86,161.64,SUP001
+PRD1015,Phone Case Basic,Electronics,Accessories,21.11,33.19,SUP017
+PRD1016,Phone Case Basic,Electronics,Accessories,16.89,26.05,SUP012
+PRD1017,Phone Case Max,Electronics,Accessories,8.43,11.79,SUP007
+PRD1018,Phone Case Max,Electronics,Accessories,8.53,13.96,SUP020
+PRD1019,USB-C Cable Lite,Electronics,Accessories,8.14,12.85,SUP013
+PRD1020,USB-C Cable Max,Electronics,Accessories,14.08,20.59,SUP024
+PRD1021,USB-C Cable Basic,Electronics,Accessories,9.1,15.38,SUP011
+PRD1022,USB-C Cable Basic,Electronics,Accessories,7.29,10.09,SUP001
+PRD1023,10-inch Tablet Pro,Electronics,Tablets,386.93,550.43,SUP032
+PRD1024,10-inch Tablet Standard,Electronics,Tablets,578.91,992.05,SUP008
+PRD1025,10-inch Tablet Lite,Electronics,Tablets,490.02,853.69,SUP020
+PRD1026,Cotton T-Shirt Basic,Apparel,Mens Wear,17.64,25.29,SUP016
+PRD1027,Cotton T-Shirt Pro,Apparel,Mens Wear,18.71,29.8,SUP006
+PRD1028,Denim Jeans Max,Apparel,Mens Wear,53.26,93.38,SUP032
+PRD1029,Denim Jeans Max,Apparel,Mens Wear,36.13,50.56,SUP005
+PRD1030,Denim Jeans Lite,Apparel,Mens Wear,32.98,50.86,SUP009
+PRD1031,Denim Jeans Basic,Apparel,Mens Wear,53.63,93.17,SUP031
+PRD1032,Formal Shirt Basic,Apparel,Mens Wear,20.21,31.93,SUP017
+PRD1033,Formal Shirt Lite,Apparel,Mens Wear,32.52,47.15,SUP028
+PRD1034,Cotton Kurta Deluxe,Apparel,Womens Wear,18,27.03,SUP013
+PRD1035,Cotton Kurta Plus,Apparel,Womens Wear,38.57,57.68,SUP020
+PRD1036,Cotton Kurta Plus,Apparel,Womens Wear,27.97,46.61,SUP024
+PRD1037,Cotton Kurta Pro,Apparel,Womens Wear,24.09,43.06,SUP029
+PRD1038,Summer Dress Pro,Apparel,Womens Wear,53.76,78.67,SUP015
+PRD1039,Summer Dress Pro,Apparel,Womens Wear,38.41,57.05,SUP022
+PRD1040,Blouse Basic,Apparel,Womens Wear,25.69,35.11,SUP015
+PRD1041,Blouse Pro,Apparel,Womens Wear,34.46,54.32,SUP015
+PRD1042,Blouse Deluxe,Apparel,Womens Wear,19.39,28.61,SUP005
+PRD1043,Blouse Lite,Apparel,Womens Wear,42.52,61.99,SUP004
+PRD1044,Running Shoes Max,Apparel,Footwear,54.42,85.45,SUP003
+PRD1045,Running Shoes Pro,Apparel,Footwear,109.07,159.12,SUP022
+PRD1046,Leather Sandals Standard,Apparel,Footwear,43.52,73.67,SUP016
+PRD1047,Leather Sandals Lite,Apparel,Footwear,28.32,47.51,SUP032
+PRD1048,Leather Sandals Deluxe,Apparel,Footwear,32.87,53.73,SUP009
+PRD1049,Leather Sandals Lite,Apparel,Footwear,42.17,67.1,SUP031
+PRD1050,Coffee Maker Lite,Home & Kitchen,Appliances,68.13,117.58,SUP027
+PRD1051,Coffee Maker Pro,Home & Kitchen,Appliances,88.87,127.43,SUP007
+PRD1052,Coffee Maker Standard,Home & Kitchen,Appliances,63.67,102.88,SUP028
+PRD1053,Toaster Plus,Home & Kitchen,Appliances,55.49,75.33,SUP027
+PRD1054,Toaster Deluxe,Home & Kitchen,Appliances,48.04,69.75,SUP004
+PRD1055,Toaster Pro,Home & Kitchen,Appliances,54.03,77.18,SUP007
+PRD1056,Blender Max,Home & Kitchen,Appliances,88.37,134.68,SUP022
+PRD1057,Blender Lite,Home & Kitchen,Appliances,105.57,149.05,SUP007
+PRD1058,Blender Lite,Home & Kitchen,Appliances,63.87,89.49,SUP013
+PRD1059,Non-stick Pan Set Lite,Home & Kitchen,Cookware,85.86,149.81,SUP029
+PRD1060,Non-stick Pan Set Lite,Home & Kitchen,Cookware,49.19,81.02,SUP028
+PRD1061,Non-stick Pan Set Plus,Home & Kitchen,Cookware,79.95,127.91,SUP018
+PRD1062,Non-stick Pan Set Max,Home & Kitchen,Cookware,64.13,93.55,SUP016
+PRD1063,Stainless Pot Max,Home & Kitchen,Cookware,23.72,41.6,SUP029
+PRD1064,Stainless Pot Pro,Home & Kitchen,Cookware,56.02,91.59,SUP007
+PRD1065,Office Chair Pro,Home & Kitchen,Furniture,181.03,272.84,SUP001
+PRD1066,Office Chair Lite,Home & Kitchen,Furniture,250.67,439.6,SUP016
+PRD1067,Office Chair Plus,Home & Kitchen,Furniture,279.68,475.72,SUP027
+PRD1068,Office Chair Lite,Home & Kitchen,Furniture,235.57,326.94,SUP031
+PRD1069,Side Table Lite,Home & Kitchen,Furniture,57.12,100.21,SUP004
+PRD1070,Side Table Pro,Home & Kitchen,Furniture,90.48,122.52,SUP025
+PRD1071,Side Table Standard,Home & Kitchen,Furniture,52.61,86.73,SUP025
+PRD1072,Premium Coffee Beans Plus,Food & Beverage,Beverages,12.09,17.2,SUP019
+PRD1073,Premium Coffee Beans Lite,Food & Beverage,Beverages,21.88,36.35,SUP032
+PRD1074,Premium Coffee Beans Standard,Food & Beverage,Beverages,23.74,34.44,SUP013
+PRD1075,Loose Leaf Tea Basic,Food & Beverage,Beverages,17.97,26.18,SUP004
+PRD1076,Loose Leaf Tea Deluxe,Food & Beverage,Beverages,12.56,21.18,SUP004
+PRD1077,Pasta Pack Pro,Food & Beverage,Packaged Foods,4.6,7.97,SUP004
+PRD1078,Pasta Pack Basic,Food & Beverage,Packaged Foods,4.63,7.43,SUP031
+PRD1079,Pasta Pack Pro,Food & Beverage,Packaged Foods,2.37,3.59,SUP011
+PRD1080,Snack Box Max,Food & Beverage,Packaged Foods,7.65,11.17,SUP006
+PRD1081,Snack Box Pro,Food & Beverage,Packaged Foods,14.73,22.49,SUP012
+PRD1082,Snack Box Deluxe,Food & Beverage,Packaged Foods,13.92,22.75,SUP005
+PRD1083,Snack Box Plus,Food & Beverage,Packaged Foods,12.95,20.41,SUP016
+PRD1084,Shampoo Bottle Basic,Healthcare,Personal Care,8.62,13.55,SUP016
+PRD1085,Shampoo Bottle Basic,Healthcare,Personal Care,5.56,9.31,SUP003
+PRD1086,Body Lotion Deluxe,Healthcare,Personal Care,9.37,12.75,SUP027
+PRD1087,Body Lotion Standard,Healthcare,Personal Care,13.75,19.66,SUP021
+PRD1088,Multivitamin Bottle Lite,Healthcare,Supplements,38.51,68.52,SUP021
+PRD1089,Multivitamin Bottle Plus,Healthcare,Supplements,37.87,57.43,SUP017
+PRD1090,Protein Powder Plus,Healthcare,Supplements,25.62,45.29,SUP020
+PRD1091,Protein Powder Max,Healthcare,Supplements,42.13,75.2,SUP021
